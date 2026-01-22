@@ -1,0 +1,18 @@
+{
+    "extends": "../../../tsconfig.json",
+    "compilerOptions": {
+        "outDir": "./dist",
+        "rootDir": "./src",
+        "paths": {
+            "@voice-ide-bot/shared-types": [
+                "../../shared/types/dist/index.d.ts"
+            ],
+            "@voice-ide-bot/infrastructure-logging": [
+                "../../infrastructure/logging/dist/index.d.ts"
+            ]
+        }
+    },
+    "include": [
+        "src/**/*"
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "name": "@voice-ide-bot/desktop",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Voice-Activated IDE Bot - Electron Desktop Application",
+    "main": "dist/main/app.js",
+    "scripts": {
+        "dev": "pnpm run build && electron .",
+        "build:main": "tsc -p tsconfig.main.json",
+        "build:preload": "tsc -p tsconfig.preload.json",
+        "build:renderer": "tsc -p tsconfig.renderer.json",
+        "build": "pnpm run build:main && pnpm run build:preload && pnpm run build:renderer && node -e \"require('fs').copyFileSync('src/renderer/index.html', 'dist/renderer/index.html')\"",
+        "start": "pnpm run build && electron .",
+        "clean": "rimraf dist out",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@voice-ide-bot/core-audio-processing": "workspace:*",
+        "@voice-ide-bot/core-command-orchestration": "workspace:*",
+        "@voice-ide-bot/adapters-stt": "workspace:*",
+        "@voice-ide-bot/adapters-nlp": "workspace:*",
+        "@voice-ide-bot/adapters-ide": "workspace:*",
+        "@voice-ide-bot/shared-types": "workspace:*",
+        "@voice-ide-bot/infrastructure-config": "workspace:*",
+        "@voice-ide-bot/infrastructure-logging": "workspace:*",
+        "@voice-ide-bot/core-context-management": "workspace:*",
+        "@voice-ide-bot/core-clarification": "workspace:*",
+        "@voice-ide-bot/core-plan-builder": "workspace:*",
+        "@voice-ide-bot/core-refactoring": "workspace:*",
+        "@voice-ide-bot/core-policy": "workspace:*",
+        "@voice-ide-bot/core-conversation-memory": "workspace:*",
+        "@voice-ide-bot/adapters-cloud": "workspace:*",
+        "@voice-ide-bot/voice-orchestrator": "workspace:*",
+        "@voice-ide-bot/tts-adapters": "workspace:*"
+    },
+    "devDependencies": {
+        "@types/node": "^20.11.0",
+        "electron": "^29.0.0",
+        "rimraf": "^5.0.0",
+        "typescript": "^5.3.0"
+    }
+}

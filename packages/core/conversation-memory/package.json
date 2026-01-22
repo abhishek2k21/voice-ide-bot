@@ -1,0 +1,19 @@
+{
+    "name": "@voice-ide-bot/core-conversation-memory",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Conversational memory manager for context-aware voice commands",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@voice-ide-bot/shared-types": "workspace:*",
+        "@voice-ide-bot/infrastructure-logging": "workspace:*"
+    },
+    "devDependencies": {
+        "typescript": "^5.3.0"
+    }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "voice-ide-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Voice-Activated IDE Bot - Developer productivity platform for controlling IDE using natural voice commands",
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm --filter @voice-ide-bot/desktop dev",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "clean": "pnpm -r clean",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "keywords": [
+    "voice",
+    "ide",
+    "automation",
+    "speech-to-text",
+    "developer-tools",
+    "electron"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "eslint": "^9.0.0",
+    "typescript": "^5.3.0",
+    "typescript-eslint": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.0.0"
+}

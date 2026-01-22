@@ -1,0 +1,17 @@
+{
+    "name": "@voice-ide-bot/shared-utils",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Shared utilities for Voice-Activated IDE Bot",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "clean": "rimraf dist",
+        "typecheck": "tsc --noEmit"
+    },
+    "devDependencies": {
+        "rimraf": "^5.0.0",
+        "typescript": "^5.3.0"
+    }
+}

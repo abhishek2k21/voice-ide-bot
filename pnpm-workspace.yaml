@@ -1,0 +1,6 @@
+packages:
+  - "apps/*"
+  - "packages/core/*"
+  - "packages/adapters/*"
+  - "packages/infrastructure/*"
+  - "packages/shared/*"

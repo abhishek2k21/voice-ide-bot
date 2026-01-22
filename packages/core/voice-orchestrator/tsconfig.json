@@ -1,0 +1,30 @@
+{
+    "extends": "../../../tsconfig.json",
+    "compilerOptions": {
+        "outDir": "./dist",
+        "rootDir": "./src",
+        "paths": {
+            "@voice-ide-bot/shared-types": [
+                "../../shared/types/dist/index.d.ts"
+            ],
+            "@voice-ide-bot/infrastructure-logging": [
+                "../../infrastructure/logging/dist/index.d.ts"
+            ],
+            "@voice-ide-bot/adapters-nlp": [
+                "../../adapters/nlp-adapters/dist/index.d.ts"
+            ],
+            "@voice-ide-bot/core-plan-builder": [
+                "../../core/plan-builder/dist/index.d.ts"
+            ],
+            "@voice-ide-bot/core-command-orchestration": [
+                "../../core/command-orchestration/dist/index.d.ts"
+            ],
+            "@voice-ide-bot/tts-adapters": [
+                "../../adapters/tts-adapters/dist/index.d.ts"
+            ]
+        }
+    },
+    "include": [
+        "src/**/*"
+    ]
+}

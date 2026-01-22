@@ -1,0 +1,26 @@
+{
+    "name": "@voice-ide-bot/voice-orchestrator",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Central state machine and controller for Voice IDE Bot",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "clean": "rimraf dist",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@voice-ide-bot/shared-types": "workspace:*",
+        "@voice-ide-bot/infrastructure-logging": "workspace:*",
+        "@voice-ide-bot/adapters-nlp": "workspace:*",
+        "@voice-ide-bot/core-plan-builder": "workspace:*",
+        "@voice-ide-bot/core-command-orchestration": "workspace:*",
+        "@voice-ide-bot/tts-adapters": "workspace:*",
+        "@voice-ide-bot/adapters-ide": "workspace:*"
+    },
+    "devDependencies": {
+        "typescript": "^5.3.3",
+        "rimraf": "^5.0.5"
+    }
+}
